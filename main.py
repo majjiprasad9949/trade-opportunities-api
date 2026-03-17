@@ -7,3 +7,6 @@ app = FastAPI(title="Trade Opportunities API", debug=True)
 
 app.include_router(auth_router)
 app.include_router(analyze_router)
+
+
+
